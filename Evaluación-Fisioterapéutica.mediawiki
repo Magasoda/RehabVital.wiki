@@ -1,5 +1,22 @@
-¿Qué es la evaluación Fisioterapéutica?
+# RehabVital 🏋️‍♂️
 
-Es un proceso sistemático y clínico
-Permite identificar disfunciones musculoesqueléticas, neurológicas y funcionales
-Base para el diagnóstico y tratamiento fisioterapéutico
+¡Bienvenido a **RehabVital**!  
+Tu herramienta para la rehabilitación y salud física.
+
+---
+
+## Índice rápido
+- [¿Qué es RehabVital?](#qué-es-rehabvital)
+- [Instalación](#instalación)
+- [Guía de uso](#guía-de-uso)
+- [Preguntas frecuentes](#preguntas-frecuentes)
+- [Contribuir](#contribuir)
+
+---
+
+## ¿Qué es RehabVital? 🤔
+
+RehabVital es una aplicación intuitiva para la gestión y seguimiento de ejercicios de rehabilitación.  
+![Demo de RehabVital](ruta/a/demo.gif)
+
+---
