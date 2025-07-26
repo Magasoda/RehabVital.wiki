@@ -1,6 +1,6 @@
 <p><strong>¿Qué es la Evaluación en Fisioterapia?<p/><strong/>
 
-# Evaluación 📋
+## Evaluación 📋
 
 Recolección de datos mediante el uso de test y medidas de evaluación, con su debido análisis, interpretación y justificación sobre estado físico y funcional del paciente, lo que permitirá establecer diagnósticos para así llevar a cabo un plan de tratamiento personalizado.
 
