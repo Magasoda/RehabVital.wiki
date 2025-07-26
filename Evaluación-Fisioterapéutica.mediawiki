@@ -6,6 +6,29 @@
 
 <img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/fd5e349a-1f5c-4e99-90e2-4f0cdee27dca" />
 
----
-## Componentes de la evaluación fisioterapéutica:
+Componentes de la Evaluación Fisioterapéutica:
+
+1. Motivo de consulta
+   - Razón principal por la que el paciente acude.
+
+2. Historia clínica
+   - Antecedentes médicos relevantes y enfermedades previas.
+
+3. Inspección
+   - Observación visual de postura, piel y movimientos.
+
+4. Palpación
+   - Exploración táctil de estructuras anatómicas para detectar dolor, temperatura o alteraciones.
+
+5. Evaluación de movilidad articular
+   - Medición del rango de movimiento de las articulaciones.
+
+6. Valoración funcional**
+   - Capacidad para realizar actividades de la vida diaria.
+
+7. Pruebas especiales**
+   - Tests específicos para identificar lesiones o alteraciones.
+
+8. Conclusión y objetivos de tratamiento**
+    - Resumen de hallazgos y metas terapéuticas.
 
