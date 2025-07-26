@@ -1,22 +1,11 @@
-# RehabVital 🏋️‍♂️
+<p><strong>¿Qué es la Evaluación en Fisioterapia?</p><strong/>
 
-¡Bienvenido a **RehabVital**!  
-Tu herramienta para la rehabilitación y salud física.
+# Evaluación 📋
 
+Recolección de datos mediante el uso de test y medidas de evaluación, con su debido análisis, interpretación y justificación sobre estado físico y funcional del paciente, lo que permitirá establecer diagnósticos para así llevar a cabo un plan de tratamiento personalizado.
+
+<img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/fd5e349a-1f5c-4e99-90e2-4f0cdee27dca" />
 ---
+## Componentes de la evaluación fisioterapéutica:
 
-## Índice rápido
-- [¿Qué es RehabVital?](#qué-es-rehabvital)
-- [Instalación](#instalación)
-- [Guía de uso](#guía-de-uso)
-- [Preguntas frecuentes](#preguntas-frecuentes)
-- [Contribuir](#contribuir)
-
----
-
-## ¿Qué es RehabVital? 🤔
-
-RehabVital es una aplicación intuitiva para la gestión y seguimiento de ejercicios de rehabilitación.  
-![Demo de RehabVital](ruta/a/demo.gif)
-
----
+- Anamnesis o historia clínica
