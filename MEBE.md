@@ -13,3 +13,4 @@ Permite la realización exitosa de las actividades de la vida diaria.
 Identifica problemas en marcha, equilibrio y función articular.
 3. Prueba de autopercepción de capacidad funcional.
  
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/867fbf9a-dfb0-4690-9624-a5f8f6bc1583" />
