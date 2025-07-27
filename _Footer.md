@@ -4,7 +4,12 @@
 Medidas basadas en la ejecución (MEBE)
 Enfoque en adulto mayor
 
-* Movilidad como elemento clave que permite la realización exitosa de las actividades de la vida diaria.
+1. Movilidad como elemento clave:
+Permite la realización exitosa de las actividades de la vida diaria.
+2. Evaluación Neuromuscular:
+Identifica problemas en marcha, equilibrio y función articular.
+3.Prueba de autopercepción de capacidad funcional.
+ 
 
 
 
