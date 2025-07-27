@@ -4,7 +4,7 @@
 <img width="650" height="343" alt="image" src="https://github.com/user-attachments/assets/4e14204c-8d23-43f1-a680-85ae257d63c1" />
 
 Medidas basadas en la ejecución (MEBE)
-
+ -La MEBE ayuda a elegir intervenciones seguras, eficaces y personalizadas, minimizando riesgos, evitando tratamientos innecesarios y promoviendo un envejecimiento más saludable y funcional. Además, garantiza una atención ética, actualizada y centrada en el paciente.
 Enfoque en adulto mayor
 
 1. Movilidad como elemento clave:
