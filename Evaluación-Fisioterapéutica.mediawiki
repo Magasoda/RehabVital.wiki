@@ -1,6 +1,6 @@
 <p><strong>¿Qué es la Evaluación en Fisioterapia?<p/><strong/>
 
-<p><strong>Evaluación 📋<p/><strong/>
+# Evaluación 📋
 
 <p>Recolección de datos mediante el uso de test y medidas de evaluación, con su debido análisis, interpretación y justificación sobre estado físico y funcional del paciente, lo que permitirá establecer diagnósticos para así llevar a cabo un plan de tratamiento personalizado.<p/>
 
@@ -31,4 +31,8 @@ Componentes de la Evaluación Fisioterapéutica:
 
 8. Conclusión y objetivos de tratamiento**
     - Resumen de hallazgos y metas terapéuticas.
+
+<img width="705" height="591" alt="image" src="https://github.com/user-attachments/assets/66c40ba4-5214-45f9-81c4-d047052a7c11" />
+
+
 
