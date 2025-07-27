@@ -8,7 +8,7 @@ Enfoque en adulto mayor
 Permite la realización exitosa de las actividades de la vida diaria.
 2. Evaluación Neuromuscular:
 Identifica problemas en marcha, equilibrio y función articular.
-3.Prueba de autopercepción de capacidad funcional.
+3. Prueba de autopercepción de capacidad funcional.
  
 
 
