@@ -4,3 +4,7 @@
 Medidas basadas en la ejecución (MEBE)
 Enfoque en adulto mayor
 
+* Movilidad como elemento clave que permite la realización exitosa de las actividades de la vida diaria.
+
+
+
