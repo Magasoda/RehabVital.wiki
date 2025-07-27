@@ -11,7 +11,7 @@ Tu herramienta para la rehabilitación y salud física.
 - [Guía de uso](#guía-de-uso)
 - [Preguntas frecuentes](#preguntas-frecuentes)
 - [Contribuir](#contribuir)
-- [Relación Médico-paciente](#Relación Médico-paciente)
+
 ---
 
 ## ¿Qué es RehabVital? 🤔
