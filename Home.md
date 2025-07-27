@@ -8,7 +8,6 @@ Tu herramienta para la rehabilitación y salud física.
 
 ## Índice 
 - [¿Qué es RehabVital?](#qué-es-rehabvital)
-- [Instalación](#instalación)
 - [Guía de uso](#guía-de-uso)
 - [Preguntas frecuentes](#preguntas-frecuentes)
 - [Contribuir](#contribuir)
