@@ -1,0 +1,1 @@
+Se creo esta pagina con el fin de tener una cercanía entre medico-paciente, para una mejor rehabilitación y compañía para seguir el tratamiento establecido
