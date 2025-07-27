@@ -3,14 +3,17 @@ Prueba de Balance de Berg
 <img width="1200" height="800" alt="image" src="https://github.com/user-attachments/assets/097f68ff-4545-4109-856f-3ddb9b4c25db" />
 
 Prueba de Romberg Modificada 
+
 <img width="596" height="447" alt="image" src="https://github.com/user-attachments/assets/90047ad8-ee7c-446d-81a6-e9c9ec479144" />
 
 Alcance funcional 
+
 <img width="568" height="544" alt="image" src="https://github.com/user-attachments/assets/d5d376a2-b408-4a47-9ccb-8d316d7ba8e6" />
 
 
 * Medidas de marcha
 Velocidad de la marcha
+
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/d697a111-1c1c-4e8f-a166-ba1d40769a04" />
 
 
